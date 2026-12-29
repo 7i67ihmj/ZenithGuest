@@ -36,9 +36,8 @@ from flask import Flask, render_template, request, jsonify, Response, stream_wit
 from flask_cors import CORS
 
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder="public/static", static_url_path="/static")
 CORS(app)
-
 # ============================================================
 # LOGIC GỐC (giữ nguyên 100%)
 # ============================================================
